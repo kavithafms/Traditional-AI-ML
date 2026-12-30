@@ -25,7 +25,7 @@ y=df['price']
 
 model=linear_model.LinearRegression()
 
-# step 5: fit the date into algorithm/brain
+# step 6: fit the date into algorithm/brain
 
 model.fit(x,y)
 
